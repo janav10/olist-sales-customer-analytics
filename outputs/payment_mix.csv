@@ -1,0 +1,6 @@
+main_payment_type,orders,revenue,average_order_value,avg_installments
+credit_card,72825,12102206.0,166.18,3.5
+boleto,19191,2769933.0,144.33,1.0
+voucher,2977,341952.0,114.86,1.1
+debit_card,1484,208371.0,140.41,1.0
+,1,,,
