@@ -67,9 +67,8 @@ Modeling choices:
 
 Four pages: **Sales Overview**, **Delivery Performance**, **Customer Experience**, **Customers & Retention**. Build steps and all DAX measures are in [`powerbi/BUILD_GUIDE.md`](powerbi/BUILD_GUIDE.md) and [`powerbi/DAX_measures.md`](powerbi/DAX_measures.md).
 
-<!-- Add dashboard screenshots here once the .pbix is built, e.g.
-![Sales Overview](docs/images/page1_sales.png)
--->
+![Sales Overview](docs/images/page1_sales.jpg)
+
 
 ## How to run
 
